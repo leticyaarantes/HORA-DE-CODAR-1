@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figuras Planas</title>
+</head>
+<body>
+
+    <script>
+    // retângulo
+    base = parseInt(prompt("Informe a base:"));
+    altura = parseInt(prompt("Informa a altura:"));
+    area = parseInt(base+altura);
+    alert("A área do retângulo é: "+area);
+    </script>
+
+    <script>
+        // quadrado
+     lado = parseInt(prompt("Informe o valor dos lados: "));
+     area = parseInt(lado*lado);
+     alert("A área de um quadrado é: "+area+"²");
+    </script>
+
+    <script>
+        // losango 
+     diagonal_maior = parseInt(prompt("Informe a diagonal maior: "));
+     diagonal_menor = parseInt(prompt("Informe a diagonal menor:    "));
+     area = parseInt(diagonal_maior*diagonal_menor) / 2;
+     alert("A área do losango é: "+area)
+    </script>
+
+    <script>
+        //trapézio
+        base_maior = parseInt( prompt("Informe a base maior: ")); 
+        base_menor = parseInt( prompt("Informe a base menor: ") ) ;
+        altura = parseInt( prompt("Informe a altura") );
+        area = ((base_maior + base_menor) * altura) / 2;
+        alert("A área do Trapézio é: " + area);
+    </script>
+
+    <script>
+        //paralelogramo
+        base = parseInt(prompt("Informe a base: "));
+        altura = parseInt(prompt("Informe a altura: "));
+        area = parseInt(base*altura);
+        alert("A base do paralelogramo é: "+area);
+    </script>
+
+    <script>
+        //triângulo
+        base = parseInt(prompt("Informe a base: "));
+        altura = parseInt(prompt("Informe a altura: "));
+        area = parseInt(base*altura)/2;
+        alert("A área do triângulo é: "+area);
+    </script>
+
+    <script>
+        //círculo
+        raio = parseInt(prompt("Informe o raio: "));
+        area = raio*3.14;
+        alert("A área do círculo é: "+area);
+    </script>
+</body>
+</html>
